@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "backend_practice_1.Endpoints.RequestEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapRequestEndpoints\u003Eb__0_1",
+    "RelativePath": "hello",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "HelloEndpoint",
+    "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439 endpoint \u0441 query \u043F\u0430\u0440\u0430\u043C\u0435\u0442\u0440\u043E\u043C name"
+  },
+  {
+    "ContainingType": "backend_practice_1.Endpoints.RequestEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapRequestEndpoints\u003Eb__0_0",
+    "RelativePath": "request-info",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetRequestInfo",
+    "Description": "\u0412\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044E \u043E \u0442\u0435\u043A\u0443\u0449\u0435\u043C HTTP \u0437\u0430\u043F\u0440\u043E\u0441\u0435"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "backend-practice-1",
+    "version": "1.0"
+  },
+  "paths": {
+    "/request-info": {
+      "get": {
+        "tags": [
+          "backend-practice-1"
+        ],
+        "description": "Возвращает информацию о текущем HTTP запросе",
+        "operationId": "GetRequestInfo",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/hello": {
+      "get": {
+        "tags": [
+          "backend-practice-1"
+        ],
+        "description": "Приветственный endpoint с query параметром name",
+        "operationId": "HelloEndpoint",
+        "parameters": [
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { },
+  "tags": [
+    {
+      "name": "backend-practice-1"
+    }
+  ]
+}
